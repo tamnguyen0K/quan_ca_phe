@@ -1,0 +1,10 @@
+﻿const router = require("express").Router();
+const c = require("../controllers/menu.controller");
+const auth = require("../middleware/auth");
+const role = require("../middleware/role");
+const upload = require("../middleware/upload");
+router.get("/", c.getAll);
+router.post("/", auth, role("admin"), upload.single("hinhAnh"), c.create);
+router.put("/:id", auth, role("admin"), upload.single("hinhAnh"), c.update);
+router.delete("/:id", auth, role("admin"), c.remove);
+module.exports = router;

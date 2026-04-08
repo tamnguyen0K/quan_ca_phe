@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "usr_user_demo",
+    "ten": "Nguyen Van User",
+    "email": "user@cafe.local",
+    "matKhau": "$2b$10$THpPmhyR6Q9OKWSZ5.vvDOmwa3qWvUvo6X.Osa8/ge5PcR/AU8.r2",
+    "role": "user"
+  },
+  {
+    "_id": "usr_admin_demo",
+    "ten": "Nguyen Van Admin",
+    "email": "admin@cafe.local",
+    "matKhau": "$2b$10$TTWlP/WGACuZLK3MAdACJ.ArReXGb1fl.A4.p106Dt.8wLdzbabje",
+    "role": "admin"
+  }
+]

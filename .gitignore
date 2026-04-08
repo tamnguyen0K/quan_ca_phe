@@ -1,0 +1,22 @@
+# Ignore everything by default at workspace root
+*
+
+# Keep git metadata helpers
+!.gitignore
+!README.md
+
+# Only include these two project folders
+!cafe_web_react/
+!cafe_web_react/**
+!cafe_web_api/
+!cafe_web_api/**
+
+# Ignore generated/runtime files inside allowed folders
+cafe_web_react/node_modules/
+cafe_web_react/dist/
+cafe_web_react/.vite/
+
+cafe_web_api/node_modules/
+cafe_web_api/uploads/
+cafe_web_api/.env
+cafe_web_api/npm-debug.log*

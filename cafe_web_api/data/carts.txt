@@ -1,0 +1,6 @@
+[
+  {
+    "userId": "usr_user_demo",
+    "items": []
+  }
+]
